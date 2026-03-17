@@ -1,5 +1,3 @@
-process.loadEnvFile();
-
-const { PORT } = process.env || 3000;
+const PORT = process.env.PORT || 3000;
 
 export { PORT };
